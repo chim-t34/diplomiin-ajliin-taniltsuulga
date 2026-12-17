@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="mn"><head><meta charset="utf-8">
-<title>Дипломын ажлын танилцуулга: Монгол гэр угсрах VR</title>
-<meta name="description" content="Монгол гэр угсрахыг заах VR сургалтын системийн дипломын ажил. Гүйцэтгэсэн: Т.Чимэд, ШУТИС.">
+<title>Дипломын ажлын ерөнхий танилцуулга: Монгол гэр угсрах VR</title>
+<meta name="description" content="Монгол гэр угсрахыг заах VR сургалтын системийн дипломын ажил: зорилго, судалгаа, 3D загвар, төлөвлөгөө. Гүйцэтгэсэн: Т.Чимэд, ШУТИС.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://chim-t34.github.io/diplomiin-ajliin-taniltsuulga/">
-<meta property="og:title" content="Дипломын ажлын танилцуулга: Монгол гэр угсрах VR"><meta property="og:description" content="Монгол гэр угсрахыг заах VR сургалтын системийн дипломын ажил. Гүйцэтгэсэн: Т.Чимэд, ШУТИС.">
+<meta property="og:title" content="Дипломын ажлын ерөнхий танилцуулга: Монгол гэр угсрах VR"><meta property="og:description" content="Монгол гэр угсрахыг заах VR сургалтын системийн дипломын ажил: зорилго, судалгаа, 3D загвар, төлөвлөгөө. Гүйцэтгэсэн: Т.Чимэд, ШУТИС.">
 <meta property="og:image" content="https://chim-t34.github.io/diplomiin-ajliin-taniltsuulga/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a0a0a">
 <link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
@@ -39,15 +39,15 @@ dialog nav{display:grid;margin-top:5vh}dialog nav a{font-size:min(12vw,7.6vh);te
 #load{position:fixed;inset:0;z-index:30;background:#0a0a0a;display:grid;place-content:center;justify-items:center;gap:20px;color:#fff;animation:bye .5s 2.1s cubic-bezier(.7,0,.2,1) forwards}
 #load.go{animation:bye .5s cubic-bezier(.7,0,.2,1) forwards}
 #load .x{font-size:min(19vw,170px);text-align:center}
-#load .x span{display:block}#load .x span:last-child{color:var(--or)}
+#load p{font-size:clamp(17px,2vw,26px);font-weight:600;text-align:center}#load .x span{display:block}#load .x span:last-child{color:var(--or)}
 @keyframes bye{to{transform:translateY(-101%);visibility:hidden}}
 
 /* кино */
 .film{height:680vh;padding:0;position:relative}
 .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .pin canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.pin h1{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-size:min(14.2vw,27svh);padding-bottom:4vh}
-.pin h1 span{display:flex;justify-content:center;align-items:center;gap:.2em}.pin h1 b{font-weight:900}
+.pin h1{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-size:min(13.4vw,23.5svh);padding-top:1vh}
+.pin h1 span{display:flex;justify-content:center;align-items:center;gap:.2em}.pin h1 b{font-weight:900}.pin h1 .kick{font-size:.21em;line-height:1.1;color:var(--or);margin-bottom:.75em;letter-spacing:0}
 #win{width:2em;height:.7em;border-radius:.1em;background:#25406f}
 .foot{position:absolute;inset:auto var(--g) 26px;display:flex;justify-content:space-between;align-items:end;gap:24px;font-size:17px;line-height:1.35;font-weight:500}
 .foot p:first-child{max-width:46ch}.foot p:last-child{white-space:nowrap}
@@ -203,7 +203,7 @@ table{width:100%;border-collapse:collapse;font-size:18px;line-height:1.3;margin-
  dl div{grid-template-columns:104px minmax(0,1fr)}table{font-size:16px}.out{font-size:32px}.ok{font-size:15px;padding:6px 12px}
  .logo span{display:none}
  .jump{left:var(--g);right:auto;bottom:auto;top:92px;gap:6px}.jump .pill{padding:0 15px;min-height:44px;font-size:16px}
- .pin h1{font-size:min(22vw,11svh);line-height:1.05;padding-bottom:9vh}.pin h1 span{flex-direction:column;gap:0}#win{width:3.9em;height:1.15em;margin:.06em 0 .04em}
+ .pin h1{font-size:min(22vw,10.4svh);line-height:1.05;padding:0 0 4vh}.pin h1 .kick{font-size:.24em}.pin h1 span{flex-direction:column;gap:0}#win{width:3.9em;height:1.15em;margin:.06em 0 .04em}
  h2,.fill .x{line-height:1.02!important}.eq b{text-wrap:balance}.when div{grid-template-columns:max-content minmax(0,1fr)}.when .x{font-size:46px;min-width:3.3em}
  .cap{bottom:auto;top:152px}.tag{text-align:center}
  .foot p:last-child{display:none}
@@ -213,25 +213,26 @@ table{width:100%;border-collapse:collapse;font-size:18px;line-height:1.3;margin-
  .eq p{font-size:16px}.eq b{font-size:18px}.src ol{columns:1}
  .eq{gap:10px}.eq .mid{order:3;grid-column:1/-1;margin-top:30px}.eq{grid-template-columns:1fr 1fr}.eq img{width:62vw}
 }
+@media(max-width:760px) and (max-height:700px){.pin h1{font-size:min(20vw,9svh)}.pin h1 .kick{font-size:.27em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#load{display:none}}
 </style></head><body class="k">
 
-<div id="load" aria-hidden="true"><div class="x"><span>Монгол гэр</span><span>угсрах VR</span></div></div>
+<div id="load" aria-hidden="true"><div class="x"><span>Монгол гэр</span><span>угсрах VR</span></div><p>Дипломын ажлын ерөнхий танилцуулга</p></div>
 
 <header><a class="logo x" href="#top" aria-label="Гэр угсрах VR, эхлэл"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><g id="wheel"><circle cx="24" cy="24" r="21"/><circle cx="24" cy="24" r="8"/><path d="M24 3v42M3 24h42M9 9l9.4 9.4M39 9l-9.4 9.4M9 39l9.4-9.4M39 39l-9.4-9.4"/></g></svg><span>Гэр угсрах VR</span></a><button id="open" class="x" aria-haspopup="dialog">Цэс +</button></header>
 <dialog id="menu" aria-label="Цэс"><button id="shut" class="x">Хаах ×</button><nav class="x"><a href="#top">Угсралт</a><a href="#goal">Зорилго</a><a href="#before">Өмнөх ажлууд</a><a href="#hand">Гурван хөдөлгөөн</a><a href="#all">Арван алхам</a><a href="#ger">Гэрийн бүтэц</a><a href="#sys">Систем</a><a href="#how">Хийх арга</a><a href="#test">Туршилт</a><a href="#now">Явц</a></nav></dialog>
 
 <main>
 <section class="film" id="top" data-c="k" aria-label="Гэрийн угсралт"><div class="pin">
-<h1 aria-label="Монгол гэрийг гараараа угсарч сур"><span><b>Монгол</b><b>гэрийг</b></span><span><b>гараараа</b><i id="win"></i></span><span><b>угсарч</b><b>сур</b></span></h1>
+<h1 aria-label="Дипломын ажлын ерөнхий танилцуулга. Монгол гэрийг гараараа угсарч сур"><span class="kick">Дипломын ажлын ерөнхий танилцуулга</span><span><b>Монгол</b><b>гэрийг</b></span><span><b>гараараа</b><i id="win"></i></span><span><b>угсарч</b><b>сур</b></span></h1>
 <canvas id="c" role="img" aria-label="Тал нутагт 5 ханат гэр тооноос бүрээс хүртэл угсрагдаж байна"></canvas>
 <div class="foot" id="foot"><p>Монгол гэр угсрах виртуал бодит байдлын сургалтын систем: хөгжүүлэлт ба үнэлгээ. ШУТИС, МХТС, дипломын ажил 2027.</p><p>Доош гүйлгээд гэрээ угсраарай ↓</p></div>
 <div class="cap" id="cap"><small></small><div class="x"></div><p></p></div>
 <div class="jump" id="jump"></div>
 </div></section>
 
-<section class="fill" data-c="k"><p class="tag">Дипломын ажлын тухай</p><div class="x" id="fill"></div>
-<p class="sub" style="margin-top:60px">Хэрэглэгч Quest 3 зүүж, 5 ханат гэрийг бүрэн хэмжээгээр нь гараараа угсарч сурах юм. ЮНЕСКО монгол гэрийн уламжлалт урлал, зан үйлийг 2013 онд соёлын биет бус өвд бүртгэсэн. Хотод өссөн залууст гэр барилцах боломж ховор тул энэ сэдвийг сонгосон.</p></section>
+<section class="fill" data-c="k"><p class="tag">Ерөнхий танилцуулга</p><div class="x" id="fill"></div>
+<p class="sub" style="margin-top:60px">Энэ сайт дипломын ажлын зорилго, судалгаа, 3D загвар, хийх төлөвлөгөөг ерөнхийд нь танилцуулна. VR хувилбар, хэрэглэгчийн туршилтыг дараагийн шатанд хийнэ.</p><p class="sub" style="margin-top:24px">Хэрэглэгч Quest 3 зүүж, 5 ханат гэрийг бүрэн хэмжээгээр нь гараараа угсарч сурах юм. ЮНЕСКО монгол гэрийн уламжлалт урлал, зан үйлийг 2013 онд соёлын биет бус өвд бүртгэсэн. Хотод өссөн залууст гэр барилцах боломж ховор тул энэ сэдвийг сонгосон.</p></section>
 
 <section id="goal" data-c="w"><p class="tag">Зорилго</p><h2 class="aim">Монгол гэр угсрах дарааллыг заах VR сургалтын системийг Quest&nbsp;3 дээр хөгжүүлж, хэрэглэгчийн мэдлэгт үзүүлэх нөлөөг хэмжих.</h2>
 <p class="tag" style="margin-top:100px">Зорилт</p>
